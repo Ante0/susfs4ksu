@@ -77,7 +77,7 @@ jobs:
 
           echo "Pushing upstream branches to GitHub..."
 
-          git push --atomic origin \
+          git push --force --atomic origin \
             'refs/remotes/upstream/*:refs/heads/*' \
             'refs/remotes/upstream-tags/*:refs/tags/*'
 
